@@ -1,6 +1,6 @@
 # Netmojo Systems
 
-Agent-forward software development. Move fast, and make things.
+Agent-forward software development by [@brentkearney](https://github.com/brentkearney). Moving fast, and making things.
 
 ## Current Projects
 
